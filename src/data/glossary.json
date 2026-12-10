@@ -1,0 +1,38 @@
+{
+  "perihelion": {
+    "term": "Perihelion",
+    "definition": "The point in a planet or comet's orbit where it passes closest to the Sun, where orbital speed reaches its maximum."
+  },
+  "aphelion": {
+    "term": "Aphelion",
+    "definition": "The farthest point of an elliptical orbit from the Sun, where a body moves slowest."
+  },
+  "albedo": {
+    "term": "Albedo",
+    "definition": "The fraction of incoming sunlight a surface reflects, from 0.0 (pitch black) to 1.0 (perfect mirror). Venus reflects 76%; Mercury just 9%."
+  },
+  "au": {
+    "term": "Astronomical Unit (AU)",
+    "definition": "The mean distance between Earth and the Sun — exactly 149,597,870.7 kilometres, or about 8 minutes 20 seconds at light speed."
+  },
+  "retrograde": {
+    "term": "Retrograde Rotation",
+    "definition": "Spinning clockwise when viewed from above the Sun's north pole — opposite most planets. Venus and Uranus rotate retrograde."
+  },
+  "ecliptic": {
+    "term": "Ecliptic Plane",
+    "definition": "The flat disk plane traced by Earth's orbit around the Sun; all eight major planets orbit within a few degrees of it."
+  },
+  "lagrange": {
+    "term": "Lagrange Point (L2)",
+    "definition": "A gravitational balance point where solar and planetary pull combine so a spacecraft like JWST orbits the Sun in lockstep with Earth."
+  },
+  "heliopause": {
+    "term": "Heliopause",
+    "definition": "The outer boundary around 120 AU where the Sun's solar wind stalls against the pressure of interstellar gas."
+  },
+  "obliquity": {
+    "term": "Axial Tilt (Obliquity)",
+    "definition": "The angle between a planet's rotational spin axis and its orbital plane, which drives seasons across a planetary year."
+  }
+}

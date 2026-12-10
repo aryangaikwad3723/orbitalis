@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "pluto",
+    "name": "Pluto",
+    "category": "Dwarf Planet · Kuiper Belt",
+    "distanceAU": 39.48,
+    "radiusKm": 1188.3,
+    "lightTimeHours": 5.47,
+    "color": "#D5C3B3",
+    "summary": "A nitrogen-glacier heart carved into ancient water-ice mountains, orbiting in an inclined ellipse with its binary partner Charon.",
+    "fact": "New Horizons took 9.5 years to cross 4.8 billion km to Pluto — its Tombaugh Regio glacier still convects slowly from internal heat.",
+    "image": "/images/pluto-new-horizons.jpg",
+    "source": { "label": "NASA Pluto Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html" }
+  },
+  {
+    "slug": "ceres",
+    "name": "Ceres",
+    "category": "Dwarf Planet · Main Asteroid Belt",
+    "distanceAU": 2.77,
+    "radiusKm": 469.7,
+    "lightTimeHours": 0.38,
+    "color": "#9B9892",
+    "summary": "The largest body in the main asteroid belt between Mars and Jupiter, holding roughly a quarter of the belt's total mass.",
+    "fact": "Bright white spots inside Occator Crater are sodium carbonate salt deposits left behind when salty subsurface brine erupted onto the surface.",
+    "source": { "label": "NASA Dawn Mission · Ceres", "url": "https://science.nasa.gov/dwarf-planets/ceres/" }
+  },
+  {
+    "slug": "eris",
+    "name": "Eris",
+    "category": "Dwarf Planet · Scattered Disc",
+    "distanceAU": 67.86,
+    "radiusKm": 1163,
+    "lightTimeHours": 9.4,
+    "color": "#DCE2EE",
+    "summary": "A bright methane-frosted dwarf world (with moon Dysnomia) whose 2005 discovery sparked the formal IAU definition of a planet.",
+    "fact": "Eris is 27% more massive than Pluto despite being slightly smaller, swinging out to 97.5 AU on a 559-year orbit.",
+    "source": { "label": "NASA Eris Overview", "url": "https://science.nasa.gov/dwarf-planets/eris/" }
+  },
+  {
+    "slug": "haumea",
+    "name": "Haumea",
+    "category": "Dwarf Planet · Kuiper Belt",
+    "distanceAU": 43.1,
+    "radiusKm": 780,
+    "lightTimeHours": 5.97,
+    "color": "#D8C9B8",
+    "summary": "An egg-shaped dwarf planet spinning once every 3.9 hours — fast enough to stretch itself into a triaxial ellipsoid with its own thin ring.",
+    "fact": "Haumea is orbited by two moons (Hi'iaka and Namaka) and a crystalline water-ice ring discovered in 2017.",
+    "source": { "label": "NASA Haumea Overview", "url": "https://science.nasa.gov/dwarf-planets/haumea/" }
+  },
+  {
+    "slug": "makemake",
+    "name": "Makemake",
+    "category": "Dwarf Planet · Kuiper Belt",
+    "distanceAU": 45.4,
+    "radiusKm": 715,
+    "lightTimeHours": 6.3,
+    "color": "#C98D72",
+    "summary": "A reddish frozen Kuiper Belt dwarf world coated in solid methane and ethane pellets, orbited by a dark moon MK 2.",
+    "fact": "At −243°C, Makemake is the second-brightest Kuiper Belt object after Pluto, taking 306 Earth years per orbit.",
+    "source": { "label": "NASA Makemake Overview", "url": "https://science.nasa.gov/dwarf-planets/makemake/" }
+  },
+  {
+    "slug": "vesta",
+    "name": "4 Vesta",
+    "category": "Protoplanet · Main Asteroid Belt",
+    "distanceAU": 2.36,
+    "radiusKm": 262.7,
+    "lightTimeHours": 0.33,
+    "color": "#A39B93",
+    "summary": "The second-most massive body in the asteroid belt — a differentiated rocky protoplanet with a towering 22 km central peak inside Rheasilvia crater.",
+    "fact": "Vesta has an iron-nickel core and basaltic crust; roughly 6% of all meteorites found on Earth are fragments blasted from Vesta.",
+    "source": { "label": "NASA Dawn · Vesta", "url": "https://science.nasa.gov/solar-system/asteroids/4-vesta/" }
+  },
+  {
+    "slug": "bennu",
+    "name": "101955 Bennu",
+    "category": "Near-Earth Asteroid · Apollo Group",
+    "distanceAU": 1.13,
+    "radiusKm": 0.245,
+    "lightTimeHours": 0.16,
+    "color": "#7B746C",
+    "summary": "A spinning-top carbon-rich rubble-pile asteroid sampled by NASA's OSIRIS-REx spacecraft in 2020 and returned to Earth in 2023.",
+    "fact": "Bennu carries pristine organic molecules and hydrated clays older than Earth itself, with a 1-in-1,750 impact chance by 2300.",
+    "source": { "label": "NASA OSIRIS-REx · Bennu", "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/" }
+  },
+  {
+    "slug": "asteroid-belt",
+    "name": "Main Asteroid Belt",
+    "category": "Debris Disk · 2.1 – 3.3 AU",
+    "distanceAU": 2.7,
+    "radiusKm": 0,
+    "lightTimeHours": 0.37,
+    "color": "#8E877E",
+    "summary": "Contrary to cinema, the asteroid belt is overwhelmingly empty: the average distance between notable asteroids exceeds 1 million kilometres.",
+    "fact": "If you gathered every asteroid in the main belt into one sphere, its total mass would still be only about 3% the mass of Earth's Moon.",
+    "source": { "label": "NASA Solar System Exploration · Asteroids", "url": "https://science.nasa.gov/solar-system/asteroids/facts/" }
+  },
+  {
+    "slug": "halley",
+    "name": "1P/Halley",
+    "category": "Periodic Comet · 0.59 – 35.1 AU",
+    "distanceAU": 17.8,
+    "radiusKm": 5.5,
+    "lightTimeHours": 2.47,
+    "color": "#9ED8FF",
+    "summary": "A dark peanut-shaped nucleus of water ice, CO, and dust growing twin dust and ionized-plasma tails every 75–76 years.",
+    "fact": "Halley's Comet last reached perihelion in 1986 and is now drifting back inward from beyond Neptune toward its next inner return in July 2061.",
+    "source": { "label": "NASA JPL Small-Body Database · 1P/Halley", "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1P" }
+  },
+  {
+    "slug": "churyumov",
+    "name": "67P/Churyumov–Gerasimenko",
+    "category": "Jupiter-Family Comet · 1.24 – 5.68 AU",
+    "distanceAU": 3.46,
+    "radiusKm": 2.0,
+    "lightTimeHours": 0.48,
+    "color": "#A5C4D4",
+    "summary": "Bilobed rubber-duck-shaped comet orbited for two years by ESA's Rosetta spacecraft and touched down on by the Philae lander in 2014.",
+    "fact": "Rosetta detected glycine (an amino acid) and phosphorus in 67P's coma — key chemical building blocks of life.",
+    "source": { "label": "ESA Rosetta Mission", "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta" }
+  }
+]

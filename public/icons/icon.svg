@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sun" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFF8E7" />
+      <stop offset="55%" stop-color="#FFB347" />
+      <stop offset="100%" stop-color="#D97706" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#05060A" />
+  <ellipse
+    cx="256"
+    cy="256"
+    rx="200"
+    ry="62"
+    transform="rotate(-22 256 256)"
+    fill="none"
+    stroke="#F2F2EE"
+    stroke-opacity="0.28"
+    stroke-width="14"
+  />
+  <circle cx="256" cy="256" r="108" fill="url(#sun)" />
+  <path
+    d="M72 330 A 200 62 -22 0 0 440 182"
+    fill="none"
+    stroke="#FFB347"
+    stroke-opacity="0.88"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <circle cx="386" cy="144" r="14" fill="#6B93D6" />
+</svg>

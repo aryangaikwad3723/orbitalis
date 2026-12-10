@@ -1,0 +1,148 @@
+[
+  {
+    "name": "Voyager 1",
+    "slug": "voyager-1",
+    "agency": "NASA",
+    "launchYear": 1977,
+    "status": "active",
+    "target": "Interstellar Space",
+    "description": "Launched on September 5, 1977, Voyager 1 is the most distant human-made object. It flew by Jupiter (1979) and Saturn (1980) before crossing into interstellar space on August 25, 2012, at 121.6 AU from the Sun.",
+    "distanceFromEarthAU": 163.5,
+    "currentPositionAU": { "x": 145.0, "y": 30.0, "z": 73.0 },
+    "sources": [
+      { "label": "NASA Voyager Mission Status", "url": "https://voyager.jpl.nasa.gov/mission/status/" },
+      { "label": "NASA Voyager Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/voyager.html" }
+    ]
+  },
+  {
+    "name": "Voyager 2",
+    "slug": "voyager-2",
+    "agency": "NASA",
+    "launchYear": 1977,
+    "status": "active",
+    "target": "Interstellar Space",
+    "description": "Launched on August 20, 1977, Voyager 2 is the only spacecraft to have visited all four giant planets: Jupiter (1979), Saturn (1981), Uranus (1986), and Neptune (1989). It crossed into interstellar space on November 5, 2018.",
+    "distanceFromEarthAU": 136.7,
+    "currentPositionAU": { "x": -105.0, "y": -80.0, "z": -40.0 },
+    "sources": [
+      { "label": "NASA Voyager Mission Status", "url": "https://voyager.jpl.nasa.gov/mission/status/" },
+      { "label": "NASA Voyager 2 NSSDC", "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-076A" }
+    ]
+  },
+  {
+    "name": "Cassini-Huygens",
+    "slug": "cassini-huygens",
+    "agency": "NASA/ESA/ASI",
+    "launchYear": 1997,
+    "status": "completed",
+    "target": "Saturn",
+    "description": "Cassini orbited Saturn for 13 years (2004–2017), studying its rings, magnetosphere, and moons. The ESA Huygens probe landed on Titan on January 14, 2005 — the most distant landing ever achieved. Cassini's Grand Finale plunged it into Saturn's atmosphere on September 15, 2017.",
+    "sources": [
+      { "label": "NASA Cassini Mission Overview", "url": "https://solarsystem.nasa.gov/missions/cassini/overview/" },
+      { "label": "ESA Huygens", "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens" }
+    ]
+  },
+  {
+    "name": "New Horizons",
+    "slug": "new-horizons",
+    "agency": "NASA",
+    "launchYear": 2006,
+    "status": "active",
+    "target": "Kuiper Belt",
+    "description": "New Horizons performed the first flyby of Pluto on July 14, 2015, revealing a geologically active world with nitrogen-ice glaciers. On January 1, 2019, it flew past Kuiper Belt object Arrokoth (2014 MU69), the most distant object ever explored by a spacecraft.",
+    "distanceFromEarthAU": 59.7,
+    "currentPositionAU": { "x": -38.0, "y": -44.0, "z": 5.0 },
+    "sources": [
+      { "label": "NASA New Horizons", "url": "https://solarsystem.nasa.gov/missions/new-horizons/overview/" },
+      { "label": "Johns Hopkins APL", "url": "https://pluto.jhuapl.edu/" }
+    ]
+  },
+  {
+    "name": "Juno",
+    "slug": "juno",
+    "agency": "NASA",
+    "launchYear": 2011,
+    "status": "active",
+    "target": "Jupiter",
+    "description": "Juno arrived at Jupiter on July 4, 2016, entering a polar orbit to study the giant planet's atmosphere, magnetic field, and interior structure. It has revealed that Jupiter's core is not compact but \"fuzzy\", blending into the surrounding hydrogen envelope.",
+    "distanceFromEarthAU": 5.2,
+    "currentPositionAU": { "x": 5.0, "y": -1.5, "z": 0.1 },
+    "sources": [
+      { "label": "NASA Juno Mission", "url": "https://solarsystem.nasa.gov/missions/juno/overview/" },
+      { "label": "SwRI Juno", "url": "https://www.missionjuno.swri.edu/" }
+    ]
+  },
+  {
+    "name": "Mars Curiosity",
+    "slug": "mars-curiosity",
+    "agency": "NASA",
+    "launchYear": 2011,
+    "status": "active",
+    "target": "Mars",
+    "description": "The Curiosity rover landed in Gale Crater on August 6, 2012, using a sky-crane manoeuvre. It has driven over 32 km, confirming that Mars once had sustained liquid water and conditions suitable for microbial life. It is now climbing Mount Sharp.",
+    "distanceFromEarthAU": 1.5,
+    "sources": [
+      { "label": "NASA Mars Curiosity", "url": "https://mars.nasa.gov/msl/" },
+      { "label": "NASA MSL Fact Sheet", "url": "https://mars.nasa.gov/msl/mission/overview/" }
+    ]
+  },
+  {
+    "name": "Mars Perseverance",
+    "slug": "mars-perseverance",
+    "agency": "NASA",
+    "launchYear": 2020,
+    "status": "active",
+    "target": "Mars",
+    "description": "Perseverance landed in Jezero Crater on February 18, 2021, to search for signs of ancient microbial life and collect rock samples for future Earth return. It carries the Ingenuity helicopter, which achieved the first powered flight on another planet on April 19, 2021.",
+    "distanceFromEarthAU": 1.5,
+    "sources": [
+      { "label": "NASA Mars 2020", "url": "https://mars.nasa.gov/mars2020/" },
+      { "label": "NASA Perseverance Overview", "url": "https://mars.nasa.gov/mars2020/mission/overview/" }
+    ]
+  },
+  {
+    "name": "James Webb Space Telescope",
+    "slug": "jwst",
+    "agency": "NASA/ESA/CSA",
+    "launchYear": 2021,
+    "status": "active",
+    "target": "Sun–Earth L2 Point",
+    "description": "JWST launched on December 25, 2021, and orbits the Sun–Earth L2 Lagrange point, 1.5 million km from Earth. Its 6.5 m primary mirror observes in infrared, peering into the atmospheres of exoplanets, the earliest galaxies, and star-forming nebulae with unprecedented resolution.",
+    "distanceFromEarthAU": 0.01,
+    "currentPositionAU": { "x": 1.01, "y": 0.0, "z": 0.0 },
+    "sources": [
+      { "label": "NASA JWST", "url": "https://webb.nasa.gov/" },
+      { "label": "ESA Webb", "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb" }
+    ]
+  },
+  {
+    "name": "Parker Solar Probe",
+    "slug": "parker-solar-probe",
+    "agency": "NASA",
+    "launchYear": 2018,
+    "status": "active",
+    "target": "Sun",
+    "description": "Parker Solar Probe is the fastest human-made object, reaching speeds above 635,000 km/h. It has flown closer to the Sun than any previous spacecraft, dipping into the solar corona and directly sampling solar wind particles and magnetic fields.",
+    "distanceFromEarthAU": 0.75,
+    "currentPositionAU": { "x": 0.1, "y": 0.05, "z": 0.0 },
+    "sources": [
+      { "label": "NASA Parker Solar Probe", "url": "https://parkersolarprobe.jhuapl.edu/" },
+      { "label": "NASA Science Parker", "url": "https://science.nasa.gov/mission/parker-solar-probe/" }
+    ]
+  },
+  {
+    "name": "BepiColombo",
+    "slug": "bepicolombo",
+    "agency": "ESA/JAXA",
+    "launchYear": 2018,
+    "status": "enroute",
+    "target": "Mercury",
+    "description": "BepiColombo is a joint ESA/JAXA mission en route to Mercury, scheduled to enter orbit in December 2025. It carries two orbiters — MPO and Mio — to study Mercury's magnetic field, exosphere, surface, and interior in unprecedented detail.",
+    "distanceFromEarthAU": 0.6,
+    "currentPositionAU": { "x": 0.35, "y": 0.15, "z": 0.02 },
+    "sources": [
+      { "label": "ESA BepiColombo", "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo" },
+      { "label": "JAXA BepiColombo", "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/current/bepicolombo.html" }
+    ]
+  }
+]
