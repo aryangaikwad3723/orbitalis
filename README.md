@@ -1,35 +1,88 @@
-# Orbitalis — A Journey Through Our Solar System
+<div align="center">
+  <img src="docs/orbitalis-cover.svg" alt="Orbitalis — a quiet journey through our Solar System" width="100%" />
 
-> Eight worlds. One star. A quiet 3D journey across 4.5 billion kilometres of mostly empty space.
+  <h1>Orbitalis</h1>
+  <p><strong>The Solar System is mostly empty.</strong><br />See its scale, worlds, and motion in an interactive 3D journey from the Sun to Voyager 1.</p>
 
-## Architecture & Tech Stack
-- **Framework:** Next.js 16 (App Router, TypeScript, static/SSG generation across `/planet/[slug]` and `/body/[slug]`)
-- **3D & Shaders:** Three.js, React Three Fiber, `@react-three/drei`, `@react-three/postprocessing`, custom GLSL shaders (Earth day/night + city lights + cloud shear, Saturn analytical ring & planet shadows, Jupiter zonal storms + Great Red Spot, Fresnel atmospheric limbs, procedural turbulent Sun, instanced asteroid & Kuiper belts)
-- **Motion, Audio & UI:** GSAP ScrollTrigger + Lenis smooth scroll, procedural Web Audio SFX & planet resonance soundscape, Framer Motion transitions, Zustand state persistence
-- **Astronomy & Live Data:** NASA JPL J2000 Keplerian ephemeris solver (`src/lib/astronomy/orbital.ts`), Solar System OpenData, NASA JPL SSD (SBDB / CAD / Sentry / Fireballs), CelesTrak NORAD TLEs, NOAA SWPC, DSCOVR EPIC, NASA APOD, Launch Library 2, and Spaceflight News API v4
+  <p>
+    <a href="https://orbitalis.space">Open the experience</a> ·
+    <a href="https://orbitalis.space/explore">Explore the orbits</a> ·
+    <a href="https://orbitalis.space/about">Sources & credits</a>
+  </p>
+</div>
 
-## Routes
-- `/` — Guided Tour (Hero, Optical Scale Bench, 8-Planet Journey, Light-Travel Photon Beam, Outer Worlds Showcase, Pale Blue Dot Finale, Crescent Portal Footer)
-- `/explore` — Free Explore 3D orbital cockpit with JPL orbit tracks, Hohmann transfer calculator, slingshot simulator, date scrubber, and 3 animated scale modes (`Visual`, `True distance`, `True size`)
-- `/planet/[slug]` — Statically generated per-planet 3D dossier with moons, telemetry tabs, atmospheric probe, voice-over captions, and shareable cards
-- `/body/[slug]` — 3D inspector & orbital telemetry for dwarf planets, protoplanets, asteroids, and comets
-- `/compare` — Planet vs Earth comparator, gravity-well escape simulator, Weight & Age calculator, and Birthday Sky chart + downloadable PNG card
-- `/missions` — Spacecraft timeline, log-radial distance map, live NASA/NOAA telemetry, and interactive Satellites / Shuttles / Meteors / Asteroids explorer
-- `/quiz` — 8 sourced scale intuition questions with downloadable score card
-- `/about` — Complete API/media credits, licenses, educational disclaimer, privacy notice, and Expedition Passport
+<br />
 
-## Setup & Scripts
+## A different sense of scale
+
+Orbitalis turns astronomical distances into something you can feel. Follow a guided passage through the planets, then leave the path and explore the system at your own pace. The distances are vast, the worlds are rendered in 3D, and the journey is grounded in real orbital data.
+
+## Take a look around
+
+| Destination | What you can do |
+| --- | --- |
+| [Guided journey](https://orbitalis.space) | Travel from the Sun through all eight planets, across interplanetary space, and out to the Pale Blue Dot. |
+| [Explore](https://orbitalis.space/explore) | Navigate a 3D orbital cockpit, scrub dates, inspect orbit tracks, and compare visual, true-distance, and true-size scales. |
+| [Planet dossiers](https://orbitalis.space/planet/earth) | Visit individual 3D worlds with moons, facts, telemetry, and shareable cards. |
+| [Small bodies](https://orbitalis.space/body/pluto) | Inspect dwarf planets, asteroids, comets, and other bodies. |
+| [Compare](https://orbitalis.space/compare) | Compare planets, try the gravity-well simulator, and see how your weight and age change elsewhere. |
+| [Missions](https://orbitalis.space/missions) | Follow spacecraft milestones and browse live space and satellite data. |
+| [Quiz](https://orbitalis.space/quiz) | Test your intuition for the scale of space and take away a score card. |
+
+## Built for the journey
+
+- **A real-time 3D Solar System** built with Three.js, React Three Fiber, and custom GLSL shaders for planetary surfaces, atmospheres, rings, and the Sun.
+- **An astronomical foundation** with a J2000 Keplerian ephemeris solver and orbital data from NASA JPL and Solar System OpenData.
+- **Live space data** from NASA, NOAA, CelesTrak, Launch Library 2, and Spaceflight News, with cached or graceful fallbacks where available.
+- **A guided, tactile interface** shaped by scroll choreography, procedural sound, reduced-motion support, and responsive controls.
+- **A field guide beyond the planets** with missions, small bodies, comparisons, a glossary, and source credits.
+
+## Run it locally
+
+### Requirements
+
+- Node.js 20 or newer
+- npm
+
+### Start the development server
+
 ```bash
-npm install
+git clone https://github.com/aryangaikwad3723/orbitalis.git
+cd orbitalis
+npm ci
 npm run dev
-npm run build
-node tests/smoke-test.mjs
 ```
 
-## Optional Environment Variables
-- `NASA_API_KEY` — Optional key for `/api/space` & `/api/catalog` NASA endpoints (falls back cleanly to `DEMO_KEY` and cached snapshot fallback when rate-limited or offline).
-- `NEXT_PUBLIC_SITE_URL` — Live deployment URL for canonical links, JSON-LD, `sitemap.xml`, `robots.txt`, and OG metadata.
-- `NEXT_PUBLIC_GITHUB_URL` — Repository URL override (`https://github.com/aryangaikwad3723/orbitalis` by default).
+Open [http://localhost:3000](http://localhost:3000). To create and serve a production build, run `npm run build` followed by `npm run start`.
 
-## Credits & Attribution
-Designed & Developed by **Aryan Gaikwad**. Planetary figures sourced from NASA NSSDC Fact Sheets and JPL Horizons J2000 ephemerides; planetary textures from Solar System Scope (CC BY 4.0); spacecraft imagery and flare footage from NASA / ISAS / JAXA public archives.
+## Configuration
+
+The experience works without credentials. Add a `.env.local` file in the project root to customize these optional values:
+
+| Variable | Purpose |
+| --- | --- |
+| `NASA_API_KEY` | NASA API access for space and catalog data. Without a key, the app uses `DEMO_KEY` and available cached fallbacks. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical site URL used for metadata, structured data, sitemap, and robots rules. |
+| `NEXT_PUBLIC_GITHUB_URL` | Repository link shown by the site. |
+
+## How the project is organized
+
+```text
+src/
+├── app/          Routes, metadata, and API endpoints
+├── components/   Interface, 3D scenes, and journey sections
+├── data/         Planet, mission, quiz, and glossary content
+└── lib/          Astronomy calculations, shared data, hooks, and utilities
+public/
+├── images/       Spacecraft and planetary imagery with source credits
+├── textures/     Progressive-resolution maps for the 3D scenes
+└── videos/       Featured space footage and attribution
+```
+
+## Data, media, and attribution
+
+Orbitalis is an educational project. Planetary values draw on NASA NSSDC fact sheets and JPL ephemerides. Planet textures are credited to Solar System Scope under CC BY 4.0; spacecraft imagery and solar footage come from NASA, ISAS, and JAXA public archives. Live data providers and asset-by-asset credits are documented in the [About page](https://orbitalis.space/about) and in the credit manifests alongside the assets.
+
+## Credits
+
+Designed and developed by **Aryan Gaikwad**. If Orbitalis helped you see the Solar System differently, share the experience with someone curious about space.
