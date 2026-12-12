@@ -68,7 +68,7 @@ npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Build the production version with `npm run build`, then serve it with `npm run start`.
+Open [http://localhost:3000](http://localhost:3000) to explore Orbitalis locally.
 
 ## Configuration
 
