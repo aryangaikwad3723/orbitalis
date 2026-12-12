@@ -52,23 +52,9 @@ Switch from the guided journey to a free 3D orbital view, compare worlds, explor
 | State & interaction | Zustand, Web Audio API |
 | Astronomy | J2000 Keplerian orbital calculations and public Solar System data |
 
-## Run locally
+## Try it now
 
-### Requirements
-
-- Node.js 20 or newer
-- npm
-
-### Install and start
-
-```bash
-git clone https://github.com/aryangaikwad3723/orbitalis.git
-cd orbitalis
-npm ci
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to explore Orbitalis locally.
+No installation or local setup is needed. [Launch the live Orbitalis experience](https://orbitalis-wheat.vercel.app/).
 
 ## Configuration
 
