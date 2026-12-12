@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/images/saturn-cassini.jpg" alt="Saturn's rings backlit by the Sun, captured by Cassini" width="100%" />
+  <img src="public/images/orbitalis-system-cover.png" alt="Orbitalis illustrated as an annotated map of the Solar System and planetary orbits" width="100%" />
 
   <h1>Orbitalis</h1>
   <p><strong>The Solar System is mostly empty.</strong><br />See its scale, worlds, and motion in an interactive 3D journey from the Sun to Voyager 1.</p>
